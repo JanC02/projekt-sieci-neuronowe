@@ -1,0 +1,4 @@
+venv
+stanford-dogs-dataset
+*.png
+*.pth
